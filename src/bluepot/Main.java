@@ -52,7 +52,7 @@ public class Main extends JFrame {
       }
       catch (IOException e) {
         System.err.println("Unexpected error.");
-        e.printStackTrace();
+        
         System.exit(2);
       }
 
